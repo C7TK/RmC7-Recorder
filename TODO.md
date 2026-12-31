@@ -4,3 +4,4 @@ for adding stuff in here, please make a dash with a cage (- []) before writing a
 - [] intel quicksync support
 - [] lightweight
 - [] low overhead
+- [] game support
